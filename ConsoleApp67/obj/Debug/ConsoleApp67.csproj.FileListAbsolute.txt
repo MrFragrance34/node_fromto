@@ -1,0 +1,7 @@
+C:\Users\Student\source\repos\ConsoleApp67\bin\Debug\ConsoleApp67.exe.config
+C:\Users\Student\source\repos\ConsoleApp67\bin\Debug\ConsoleApp67.exe
+C:\Users\Student\source\repos\ConsoleApp67\bin\Debug\ConsoleApp67.pdb
+C:\Users\Student\source\repos\ConsoleApp67\obj\Debug\ConsoleApp67.csproj.AssemblyReference.cache
+C:\Users\Student\source\repos\ConsoleApp67\obj\Debug\ConsoleApp67.csproj.CoreCompileInputs.cache
+C:\Users\Student\source\repos\ConsoleApp67\obj\Debug\ConsoleApp67.exe
+C:\Users\Student\source\repos\ConsoleApp67\obj\Debug\ConsoleApp67.pdb
