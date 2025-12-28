@@ -25,6 +25,7 @@ namespace list
         public bool HasNext() { return this.next != null; }
         public void SetValue(T value) { this.Value = value; }
         public void SetNext(Node<T> next) { this.next = next; }
-        public override string ToString() { return Value.ToString(); }
+        public override string ToString() { return this.Value+"--->"+this.next; }
     }
+
 }
